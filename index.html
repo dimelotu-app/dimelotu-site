@@ -12,9 +12,9 @@
 /* VOICE: warm, confident, grown-up language school with a wink.
    IDEA: a conversation card stack, like the app's Learn page, one voice note answering another.
    PICTURE: two phone-style cards in Spanish and English, voice waveforms, A and ñ bubbles.
-   COLOUR and TYPE: Dímelo Tú navy #0E5AA7 / deep #13233A, coral #FF6B5A accent, white; Plus Jakarta Sans.
+   COLOUR and TYPE: Dímelo Tú navy #4B2A8F / deep #1E1238, coral #FF2E8A accent, white; Plus Jakarta Sans.
    LAYOUT: nav, hero split (stacks on phones), how it works, connect on your terms, waitlist form, footer. */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1a2c);--soft:light-dark(#f3f7fc,#13233a);--ink:light-dark(#13233a,#eef3fa);--ink2:light-dark(#4f5d73,#b7c3d4);--blue:#0E5AA7;--blue2:light-dark(#0E5AA7,#5aa2ec);--deep:#13233A;--coral:#FF6B5A;--line:light-dark(#dce5f0,#24405f);--card:light-dark(#ffffff,#172c47)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#150c28);--soft:light-dark(#f5f1fb,#221640);--ink:light-dark(#1e1238,#f2eefa);--ink2:light-dark(#5a5270,#c4bbd8);--blue:#4B2A8F;--blue2:light-dark(#4B2A8F,#b49af0);--deep:#1E1238;--coral:#FF2E8A;--line:light-dark(#e3ddf0,#3a2a5c);--card:light-dark(#ffffff,#1f1438)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,-apple-system,Segoe UI,sans-serif;overflow-x:clip}
@@ -33,11 +33,11 @@ nav{display:flex;align-items:center;gap:12px;padding:16px 0}
 .btn:hover{filter:brightness(1.08)}.btn:focus-visible,input:focus-visible,select:focus-visible,.lang button:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
 .navbtn{padding:10px 18px;min-height:44px;font-size:15px}
 .hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center;padding:clamp(20px,4vw,56px) 0 clamp(40px,6vw,80px)}
-.pill{display:inline-block;background:light-dark(#ffe9e6,#3a2230);color:light-dark(#b8382a,#ffb3a9);font-weight:700;font-size:13px;padding:6px 12px;border-radius:999px}
+.pill{display:inline-block;background:light-dark(#ffe6f1,#3a1730);color:light-dark(#b0105e,#ff9cc8);font-weight:700;font-size:13px;padding:6px 12px;border-radius:999px}
 h1{font-size:clamp(34px,5.2vw,54px);line-height:1.05;letter-spacing:-1.2px;margin:16px 0;text-wrap:balance}
 .lead{font-size:18px;color:var(--ink2);max-width:34em;margin:0 0 26px}
 .small{font-size:14px;color:var(--ink2)}
-.biglogo{display:block;border-radius:26px;margin-bottom:18px;box-shadow:0 10px 30px rgba(19,35,58,.25)}
+.biglogo{display:block;border-radius:26px;margin-bottom:18px;box-shadow:0 10px 30px rgba(30,18,56,.25)}
 .alt{font-size:clamp(20px,2.6vw,28px);font-weight:700;line-height:1.2;color:var(--coral);margin:-6px 0 18px;text-wrap:balance}
 .alt.sm{font-size:clamp(17px,2vw,21px);margin:-4px 0 10px}
 .scene{position:relative;aspect-ratio:1/0.92;background:var(--blue);border-radius:32px;overflow:hidden}
@@ -57,7 +57,7 @@ h2{font-size:clamp(28px,3.6vw,40px);line-height:1.1;letter-spacing:-.8px;margin:
 .heartcard{background:var(--deep);color:#fff;border-radius:28px;padding:28px}
 .toggle{display:flex;align-items:center;justify-content:space-between;background:rgba(255,255,255,.08);border-radius:18px;padding:14px 16px;margin-top:12px}
 .sw{width:52px;height:30px;border-radius:15px;background:var(--coral);position:relative;flex:none}.sw::after{content:"";position:absolute;right:3px;top:3px;width:24px;height:24px;border-radius:12px;background:#fff}
-.sw.off{background:#4f5d73}.sw.off::after{right:auto;left:3px}
+.sw.off{background:#5a5270}.sw.off::after{right:auto;left:3px}
 form{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:clamp(20px,4vw,36px);max-width:620px;margin:28px auto 0;display:grid;gap:16px}
 label{font-weight:600;font-size:15px;display:grid;gap:6px}
 input,select{font:16px "Plus Jakarta Sans",sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;min-height:48px;width:100%}
@@ -97,34 +97,34 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center}
     </div>
     <div class="scene" aria-hidden="true">
       <svg viewBox="0 0 520 480" preserveAspectRatio="xMidYMid slice">
-        <circle cx="440" cy="70" r="140" fill="#1C73CF"/><circle cx="60" cy="460" r="160" fill="#0A3D73"/>
+        <circle cx="440" cy="70" r="140" fill="#6A3FC1"/><circle cx="60" cy="460" r="160" fill="#2E1460"/>
         <g transform="translate(36 70) rotate(-4)">
-          <rect width="300" height="190" rx="26" fill="#0A3D73" opacity=".35" transform="translate(8 12)"/>
+          <rect width="300" height="190" rx="26" fill="#2E1460" opacity=".35" transform="translate(8 12)"/>
           <rect width="300" height="190" rx="26" fill="#fff"/>
-          <circle cx="40" cy="40" r="18" fill="#E6EFFA"/><text x="40" y="46" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-weight="800" font-size="15" fill="#0E5AA7">R</text>
-          <text x="68" y="36" font-family="Plus Jakarta Sans,sans-serif" font-weight="700" font-size="14" fill="#13233A">Rosa</text>
-          <text x="68" y="54" font-family="Plus Jakarta Sans,sans-serif" font-size="12" fill="#4F5D73">Practicing English</text>
-          <rect x="248" y="26" width="32" height="22" rx="7" fill="none" stroke="#1D4E89" stroke-width="1.5"/><text x="264" y="41" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-weight="700" font-size="11" fill="#1D4E89">EN</text>
-          <text x="22" y="96" font-family="Plus Jakarta Sans,sans-serif" font-weight="800" font-size="19" fill="#13233A">What's your favorite movie?</text>
-          <rect x="20" y="118" width="260" height="50" rx="16" fill="#F3F7FC"/>
-          <circle cx="46" cy="143" r="15" fill="#0E5AA7"/><path d="M41 135 L53 143 L41 151 Z" fill="#fff"/>
-          <g class="wave" fill="#0E5AA7">
+          <circle cx="40" cy="40" r="18" fill="#EDE6F8"/><text x="40" y="46" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-weight="800" font-size="15" fill="#4B2A8F">R</text>
+          <text x="68" y="36" font-family="Plus Jakarta Sans,sans-serif" font-weight="700" font-size="14" fill="#1E1238">Rosa</text>
+          <text x="68" y="54" font-family="Plus Jakarta Sans,sans-serif" font-size="12" fill="#5A5270">Practicing English</text>
+          <rect x="248" y="26" width="32" height="22" rx="7" fill="none" stroke="#3E2378" stroke-width="1.5"/><text x="264" y="41" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-weight="700" font-size="11" fill="#3E2378">EN</text>
+          <text x="22" y="96" font-family="Plus Jakarta Sans,sans-serif" font-weight="800" font-size="19" fill="#1E1238">What's your favorite movie?</text>
+          <rect x="20" y="118" width="260" height="50" rx="16" fill="#F5F1FB"/>
+          <circle cx="46" cy="143" r="15" fill="#4B2A8F"/><path d="M41 135 L53 143 L41 151 Z" fill="#fff"/>
+          <g class="wave" fill="#4B2A8F">
             <rect x="72" y="134" width="5" height="18" rx="2.5"/><rect x="82" y="129" width="5" height="28" rx="2.5"/><rect x="92" y="136" width="5" height="14" rx="2.5"/><rect x="102" y="127" width="5" height="32" rx="2.5"/><rect x="112" y="133" width="5" height="20" rx="2.5"/><rect x="122" y="130" width="5" height="26" rx="2.5"/><rect x="132" y="136" width="5" height="14" rx="2.5"/><rect x="142" y="128" width="5" height="30" rx="2.5"/><rect x="152" y="134" width="5" height="18" rx="2.5"/><rect x="162" y="131" width="5" height="24" rx="2.5"/><rect x="172" y="136" width="5" height="14" rx="2.5"/><rect x="182" y="130" width="5" height="26" rx="2.5"/><rect x="192" y="134" width="5" height="18" rx="2.5"/>
           </g>
-          <text x="262" y="148" text-anchor="end" font-family="Plus Jakarta Sans,sans-serif" font-weight="600" font-size="13" fill="#4F5D73">0:14</text>
+          <text x="262" y="148" text-anchor="end" font-family="Plus Jakarta Sans,sans-serif" font-weight="600" font-size="13" fill="#5A5270">0:14</text>
         </g>
         <g transform="translate(176 262) rotate(3)">
-          <rect width="300" height="170" rx="26" fill="#0A3D73" opacity=".35" transform="translate(8 12)"/>
+          <rect width="300" height="170" rx="26" fill="#2E1460" opacity=".35" transform="translate(8 12)"/>
           <rect width="300" height="170" rx="26" fill="#fff"/>
-          <text x="22" y="36" font-family="Plus Jakarta Sans,sans-serif" font-weight="700" font-size="12" fill="#0E5AA7">YOUR TURN · ES</text>
-          <text x="22" y="66" font-family="Plus Jakarta Sans,sans-serif" font-weight="800" font-size="19" fill="#13233A">¿Cuál es tu película</text>
-          <text x="22" y="90" font-family="Plus Jakarta Sans,sans-serif" font-weight="800" font-size="19" fill="#13233A">favorita?</text>
+          <text x="22" y="36" font-family="Plus Jakarta Sans,sans-serif" font-weight="700" font-size="12" fill="#4B2A8F">YOUR TURN · ES</text>
+          <text x="22" y="66" font-family="Plus Jakarta Sans,sans-serif" font-weight="800" font-size="19" fill="#1E1238">¿Cuál es tu película</text>
+          <text x="22" y="90" font-family="Plus Jakarta Sans,sans-serif" font-weight="800" font-size="19" fill="#1E1238">favorita?</text>
           <rect x="20" y="108" width="260" height="42" rx="14" fill="#E7F6EE"/>
           <circle cx="42" cy="129" r="11" fill="#1E9E5A"/><path d="M36.5 129 l4 4 l7.5-8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
           <text x="62" y="134" font-family="Plus Jakarta Sans,sans-serif" font-weight="700" font-size="15" fill="#1E9E5A">You got it!</text>
         </g>
-        <g transform="translate(398 40)"><circle r="34" fill="#FF6B5A"/><text y="11" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-weight="800" font-size="30" fill="#fff">ñ</text></g>
-        <g transform="translate(470 236)"><circle r="26" fill="#fff"/><text y="9" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-weight="800" font-size="24" fill="#0E5AA7">A</text></g>
+        <g transform="translate(398 40)"><circle r="34" fill="#FF2E8A"/><text y="11" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-weight="800" font-size="30" fill="#fff">ñ</text></g>
+        <g transform="translate(470 236)"><circle r="26" fill="#fff"/><text y="9" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-weight="800" font-size="24" fill="#4B2A8F">A</text></g>
       </svg>
     </div>
   </header>
@@ -156,10 +156,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center}
       </ul>
     </div>
     <div class="heartcard" aria-hidden="true">
-      <div style="font-weight:700;font-size:13px;color:#9FC3EE" data-t="cardL">YOUR SETTINGS</div>
+      <div style="font-weight:700;font-size:13px;color:#C9B6F2" data-t="cardL">YOUR SETTINGS</div>
       <div class="toggle"><span data-t="cardA">Learning partner</span><span class="sw"></span></div>
       <div class="toggle"><span data-t="cardB">Flirt Mode ♥</span><span class="sw off"></span></div>
-      <p style="margin:14px 2px 0;color:#b7c3d4;font-size:14px" data-t="cardN">Flirt Mode is off by default for this example. Turn it on only if you want to.</p>
+      <p style="margin:14px 2px 0;color:#c4bbd8;font-size:14px" data-t="cardN">Flirt Mode is off by default for this example. Turn it on only if you want to.</p>
     </div>
   </div>
 </section>
