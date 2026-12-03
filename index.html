@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dímelo Tú — waitlist</title>
+<meta name="description" content="Learn Spanish and English with a real person. Daily voice practice, role-play missions and gentle feedback. Join the Dímelo Tú waitlist.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, confident, grown-up language school with a wink.
+   IDEA: a conversation card stack, like the app's Learn page, one voice note answering another.
+   PICTURE: two phone-style cards in Spanish and English, voice waveforms, A and ñ bubbles.
+   COLOUR and TYPE: Dímelo Tú navy #0E5AA7 / deep #13233A, coral #FF6B5A accent, white; Plus Jakarta Sans.
+   LAYOUT: nav, hero split (stacks on phones), how it works, connect on your terms, waitlist form, footer. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1a2c);--soft:light-dark(#f3f7fc,#13233a);--ink:light-dark(#13233a,#eef3fa);--ink2:light-dark(#4f5d73,#b7c3d4);--blue:#0E5AA7;--blue2:light-dark(#0E5AA7,#5aa2ec);--deep:#13233A;--coral:#FF6B5A;--line:light-dark(#dce5f0,#24405f);--card:light-dark(#ffffff,#172c47)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,-apple-system,Segoe UI,sans-serif;overflow-x:clip}
+a{color:var(--blue2)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,16px)}
+nav{display:flex;align-items:center;gap:12px;padding:16px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:22px;font-style:italic;letter-spacing:-.5px;color:var(--ink);text-decoration:none;margin-right:auto}
+.logo b{color:var(--coral)}
+.bub{width:34px;height:34px;position:relative;flex:none}
+.bub i{position:absolute;width:22px;height:22px;border-radius:11px;font:800 12px/22px "Plus Jakarta Sans",sans-serif;font-style:normal;text-align:center;color:#fff}
+.bub i:first-child{left:0;top:0;background:var(--blue)}.bub i:last-child{right:0;bottom:0;background:var(--coral)}
+.lang{display:flex;border:1.5px solid var(--line);border-radius:999px;padding:3px}
+.lang button{border:0;background:none;color:var(--ink2);font:600 14px "Plus Jakarta Sans",sans-serif;padding:7px 12px;border-radius:999px;cursor:pointer;min-height:36px}
+.lang button[aria-pressed=true]{background:var(--blue);color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--blue);color:#fff;border:0;border-radius:999px;padding:14px 24px;font:700 16px "Plus Jakarta Sans",sans-serif;text-decoration:none;cursor:pointer;min-height:48px}
+.btn:hover{filter:brightness(1.08)}.btn:focus-visible,input:focus-visible,select:focus-visible,.lang button:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.navbtn{padding:10px 18px;min-height:44px;font-size:15px}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center;padding:clamp(20px,4vw,56px) 0 clamp(40px,6vw,80px)}
+.pill{display:inline-block;background:light-dark(#ffe9e6,#3a2230);color:light-dark(#b8382a,#ffb3a9);font-weight:700;font-size:13px;padding:6px 12px;border-radius:999px}
+h1{font-size:clamp(34px,5.2vw,54px);line-height:1.05;letter-spacing:-1.2px;margin:16px 0;text-wrap:balance}
+.lead{font-size:18px;color:var(--ink2);max-width:34em;margin:0 0 26px}
+.small{font-size:14px;color:var(--ink2)}
+.biglogo{display:block;border-radius:26px;margin-bottom:18px;box-shadow:0 10px 30px rgba(19,35,58,.25)}
+.alt{font-size:clamp(20px,2.6vw,28px);font-weight:700;line-height:1.2;color:var(--coral);margin:-6px 0 18px;text-wrap:balance}
+.alt.sm{font-size:clamp(17px,2vw,21px);margin:-4px 0 10px}
+.scene{position:relative;aspect-ratio:1/0.92;background:var(--blue);border-radius:32px;overflow:hidden}
+.scene svg{position:absolute;inset:0;width:100%;height:100%}
+.band{padding:clamp(40px,6vw,80px) 0}
+.soft{background:var(--soft)}
+h2{font-size:clamp(28px,3.6vw,40px);line-height:1.1;letter-spacing:-.8px;margin:0 0 10px;text-wrap:balance}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px}
+.step .n{width:40px;height:40px;border-radius:20px;background:var(--blue);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;margin-bottom:12px}
+.step h3{margin:0 0 6px;font-size:19px}.step p{margin:0;color:var(--ink2)}
+.terms{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.list{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:14px}
+.list li{display:flex;gap:12px;align-items:flex-start}
+.dot{flex:none;width:28px;height:28px;border-radius:14px;background:var(--blue);color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:800;margin-top:1px}
+.dot.c{background:var(--coral)}
+.heartcard{background:var(--deep);color:#fff;border-radius:28px;padding:28px}
+.toggle{display:flex;align-items:center;justify-content:space-between;background:rgba(255,255,255,.08);border-radius:18px;padding:14px 16px;margin-top:12px}
+.sw{width:52px;height:30px;border-radius:15px;background:var(--coral);position:relative;flex:none}.sw::after{content:"";position:absolute;right:3px;top:3px;width:24px;height:24px;border-radius:12px;background:#fff}
+.sw.off{background:#4f5d73}.sw.off::after{right:auto;left:3px}
+form{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:clamp(20px,4vw,36px);max-width:620px;margin:28px auto 0;display:grid;gap:16px}
+label{font-weight:600;font-size:15px;display:grid;gap:6px}
+input,select{font:16px "Plus Jakarta Sans",sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;min-height:48px;width:100%}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:500}.check input{width:22px;height:22px;min-height:0;flex:none;margin-top:2px}
+.err{color:light-dark(#b42318,#ff8a80);font-size:14px;margin:0;min-height:0}
+.done{text-align:center;padding:8px}.done h3{font-size:24px;margin:8px 0}
+.offer{max-width:620px;margin:0 auto;text-align:center}
+footer{padding:28px 0 40px;border-top:1px solid var(--line);color:var(--ink2);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center}
+[hidden]{display:none!important}
+@media(max-width:820px){.hero,.terms{grid-template-columns:minmax(0,1fr)}.grid3{grid-template-columns:minmax(0,1fr)}.navbtn{display:none}}
+@media(max-width:520px){.two{grid-template-columns:minmax(0,1fr)}.lead{font-size:17px}}
+@media(prefers-reduced-motion:no-preference){.wave rect{animation:w 1.4s ease-in-out infinite alternate;transform-origin:center;transform-box:fill-box}.wave rect:nth-child(3n){animation-delay:.3s}.wave rect:nth-child(3n+1){animation-delay:.6s}@keyframes w{to{transform:scaleY(.45)}}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <a class="logo" href="#top" aria-label="Dímelo Tú"><img src="logo-64.jpg" width="38" height="38" alt="" style="border-radius:10px"><span>Dímelo <b>Tú</b></span></a>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-set="en" aria-pressed="true">EN</button>
+      <button type="button" data-set="es" aria-pressed="false">ES</button>
+    </div>
+    <a class="btn navbtn" href="#join" data-t="navJoin">Join the waitlist</a>
+  </nav>
+
+  <header class="hero" id="top">
+    <div>
+      <img class="biglogo" src="logo.jpg" width="104" height="104" alt="Dímelo Tú logo">
+      <span class="pill" data-t="pill">Coming January 2027 · iPhone first</span>
+      <h1 data-t="h1">Learn a language. Make a connection.</h1>
+      <p class="alt" data-alt="h1">Aprende un idioma. Conecta con alguien.</p>
+      <p class="lead" data-t="lead">Dímelo Tú pairs English and Spanish speakers for a few minutes of voice practice a day: conversation questions, role-play missions and gentle feedback from someone who speaks it every day.</p>
+      <a class="btn" href="#join" data-t="cta">Join the waitlist</a>
+      <p class="small" style="margin-top:12px" data-t="ctaNote">Free to join · 18+ · Founding partners get 1 year of Premium</p>
+    </div>
+    <div class="scene" aria-hidden="true">
+      <svg viewBox="0 0 520 480" preserveAspectRatio="xMidYMid slice">
+        <circle cx="440" cy="70" r="140" fill="#1C73CF"/><circle cx="60" cy="460" r="160" fill="#0A3D73"/>
+        <g transform="translate(36 70) rotate(-4)">
+          <rect width="300" height="190" rx="26" fill="#0A3D73" opacity=".35" transform="translate(8 12)"/>
+          <rect width="300" height="190" rx="26" fill="#fff"/>
+          <circle cx="40" cy="40" r="18" fill="#E6EFFA"/><text x="40" y="46" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-weight="800" font-size="15" fill="#0E5AA7">R</text>
+          <text x="68" y="36" font-family="Plus Jakarta Sans,sans-serif" font-weight="700" font-size="14" fill="#13233A">Rosa</text>
+          <text x="68" y="54" font-family="Plus Jakarta Sans,sans-serif" font-size="12" fill="#4F5D73">Practicing English</text>
+          <rect x="248" y="26" width="32" height="22" rx="7" fill="none" stroke="#1D4E89" stroke-width="1.5"/><text x="264" y="41" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-weight="700" font-size="11" fill="#1D4E89">EN</text>
+          <text x="22" y="96" font-family="Plus Jakarta Sans,sans-serif" font-weight="800" font-size="19" fill="#13233A">What's your favorite movie?</text>
+          <rect x="20" y="118" width="260" height="50" rx="16" fill="#F3F7FC"/>
+          <circle cx="46" cy="143" r="15" fill="#0E5AA7"/><path d="M41 135 L53 143 L41 151 Z" fill="#fff"/>
+          <g class="wave" fill="#0E5AA7">
+            <rect x="72" y="134" width="5" height="18" rx="2.5"/><rect x="82" y="129" width="5" height="28" rx="2.5"/><rect x="92" y="136" width="5" height="14" rx="2.5"/><rect x="102" y="127" width="5" height="32" rx="2.5"/><rect x="112" y="133" width="5" height="20" rx="2.5"/><rect x="122" y="130" width="5" height="26" rx="2.5"/><rect x="132" y="136" width="5" height="14" rx="2.5"/><rect x="142" y="128" width="5" height="30" rx="2.5"/><rect x="152" y="134" width="5" height="18" rx="2.5"/><rect x="162" y="131" width="5" height="24" rx="2.5"/><rect x="172" y="136" width="5" height="14" rx="2.5"/><rect x="182" y="130" width="5" height="26" rx="2.5"/><rect x="192" y="134" width="5" height="18" rx="2.5"/>
+          </g>
+          <text x="262" y="148" text-anchor="end" font-family="Plus Jakarta Sans,sans-serif" font-weight="600" font-size="13" fill="#4F5D73">0:14</text>
+        </g>
+        <g transform="translate(176 262) rotate(3)">
+          <rect width="300" height="170" rx="26" fill="#0A3D73" opacity=".35" transform="translate(8 12)"/>
+          <rect width="300" height="170" rx="26" fill="#fff"/>
+          <text x="22" y="36" font-family="Plus Jakarta Sans,sans-serif" font-weight="700" font-size="12" fill="#0E5AA7">YOUR TURN · ES</text>
+          <text x="22" y="66" font-family="Plus Jakarta Sans,sans-serif" font-weight="800" font-size="19" fill="#13233A">¿Cuál es tu película</text>
+          <text x="22" y="90" font-family="Plus Jakarta Sans,sans-serif" font-weight="800" font-size="19" fill="#13233A">favorita?</text>
+          <rect x="20" y="108" width="260" height="42" rx="14" fill="#E7F6EE"/>
+          <circle cx="42" cy="129" r="11" fill="#1E9E5A"/><path d="M36.5 129 l4 4 l7.5-8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="62" y="134" font-family="Plus Jakarta Sans,sans-serif" font-weight="700" font-size="15" fill="#1E9E5A">You got it!</text>
+        </g>
+        <g transform="translate(398 40)"><circle r="34" fill="#FF6B5A"/><text y="11" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-weight="800" font-size="30" fill="#fff">ñ</text></g>
+        <g transform="translate(470 236)"><circle r="26" fill="#fff"/><text y="9" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-weight="800" font-size="24" fill="#0E5AA7">A</text></g>
+      </svg>
+    </div>
+  </header>
+</div>
+
+<section class="band soft" id="how">
+  <div class="wrap">
+    <h2 data-t="howT">How it works</h2>
+    <p class="alt sm" data-alt="howT"></p>
+    <p class="small" style="font-size:17px" data-t="howS">A few minutes a day, with a partner who speaks the language you're learning and wants to learn yours.</p>
+    <div class="grid3">
+      <div class="step"><div class="n">1</div><h3 data-t="s1T">Meet your language partner</h3><p data-t="s1P">We match you with someone who speaks what you're learning and is learning what you speak.</p></div>
+      <div class="step"><div class="n">2</div><h3 data-t="s2T">Practice out loud</h3><p data-t="s2P">Answer a daily conversation question and act out short role-play missions, like ordering coffee or making weekend plans, by voice.</p></div>
+      <div class="step"><div class="n">3</div><h3 data-t="s3T">Help each other</h3><p data-t="s3P">Give and get gentle feedback, try again, and tap "Got it" when it clicks. Then the next question unlocks.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap terms">
+    <div>
+      <h2 data-t="termsT">Connect on your terms</h2>
+    <p class="alt sm" data-alt="termsT"></p>
+      <p class="small" style="font-size:17px" data-t="termsS">Dímelo Tú is a language exchange first. If you'd also like to meet someone special, that's up to you.</p>
+      <ul class="list">
+        <li><span class="dot">✓</span><span data-t="t1">Learning only, or open to flirting: you choose, and you can change it anytime.</span></li>
+        <li><span class="dot">✓</span><span data-t="t2">Private chat only opens when you both want it. Photos only when you allow them.</span></li>
+        <li><span class="dot c">✓</span><span data-t="t3">Block and report from any chat, free for everyone. Adults 18+ only.</span></li>
+      </ul>
+    </div>
+    <div class="heartcard" aria-hidden="true">
+      <div style="font-weight:700;font-size:13px;color:#9FC3EE" data-t="cardL">YOUR SETTINGS</div>
+      <div class="toggle"><span data-t="cardA">Learning partner</span><span class="sw"></span></div>
+      <div class="toggle"><span data-t="cardB">Flirt Mode ♥</span><span class="sw off"></span></div>
+      <p style="margin:14px 2px 0;color:#b7c3d4;font-size:14px" data-t="cardN">Flirt Mode is off by default for this example. Turn it on only if you want to.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band soft" id="join">
+  <div class="wrap">
+    <div class="offer">
+      <h2 data-t="joinT">Join the waitlist</h2>
+    <p class="alt sm" data-alt="joinT"></p>
+      <p class="small" style="font-size:17px" data-t="joinS">We'll invite people in small groups, balancing English and Spanish speakers so everyone has a partner. Our first 30 founding partners get 1 year of Premium free.</p>
+    </div>
+    <form id="f" novalidate>
+      <div id="fields" style="display:grid;gap:16px">
+        <label><span data-t="email">Email</span><input id="email" type="email" autocomplete="email" required placeholder="name@email.com"></label>
+        <div class="two">
+          <label><span data-t="speak">I speak</span>
+            <select id="speaks"><option value="en" data-t="oEn">English</option><option value="es" data-t="oEs">Spanish</option><option value="other" data-t="oOther">Another language</option></select></label>
+          <label><span data-t="learn">I want to learn</span>
+            <select id="learning"><option value="es" data-t="oEs">Spanish</option><option value="en" data-t="oEn">English</option><option value="other" data-t="oOther">Another language</option></select></label>
+        </div>
+        <label id="otherWrap" hidden><span data-t="other">Which language?</span><input id="other" type="text" maxlength="40" placeholder="Italiano"></label>
+        <label><span data-t="city">City (optional)</span><input id="city" type="text" maxlength="60" autocomplete="address-level2" placeholder="Nashville, TN"></label>
+        <label class="check"><input id="adult" type="checkbox"><span data-t="adult">I'm 18 or older and I'd like emails about Dímelo Tú. Unsubscribe anytime.</span></label>
+        <p class="err" id="err" role="alert"></p>
+        <button class="btn" type="submit" id="go" data-t="submit">Join the waitlist</button>
+      </div>
+      <div class="done" id="done" hidden>
+        <img src="logo-64.jpg" width="56" height="56" alt="" style="border-radius:14px">
+        <h3 data-t="doneT">You're on the list!</h3>
+        <p class="small" data-t="doneP">We'll email you when it's your turn to join. Follow along on Instagram and Facebook: @dimelotu</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Dímelo Tú</span>
+    <a href="https://www.instagram.com/dimelotu/">Instagram</a>
+    <a href="https://www.facebook.com/dimelotu">Facebook</a>
+    <span data-t="foot">Questions? hola@dimelotu.app</span>
+  </div>
+</footer>
+
+<script>
+{
+const ES={h1x:"",navJoin:"Únete a la lista",pill:"Llega en enero de 2027 · primero en iPhone",h1:"Aprende un idioma. Conecta con alguien.",lead:"Dímelo Tú une a hablantes de inglés y español para practicar unos minutos al día con la voz: preguntas para conversar, misiones de juego de roles y comentarios amables de alguien que lo habla todos los días.",cta:"Únete a la lista",ctaNote:"Gratis · 18+ · Los socios fundadores reciben 1 año de Premium",howT:"Cómo funciona",howS:"Unos minutos al día, con alguien que habla el idioma que aprendes y quiere aprender el tuyo.",s1T:"Conoce a tu compañero de idiomas",s1P:"Te conectamos con alguien que habla lo que aprendes y aprende lo que tú hablas.",s2T:"Practica en voz alta",s2P:"Responde una pregunta del día y actúa misiones cortas, como pedir un café o hacer planes para el fin de semana, con tu voz.",s3T:"Ayúdense",s3P:"Den y reciban comentarios amables, intenten otra vez y toquen «¡Entendido!» cuando salga bien. Luego se abre la siguiente pregunta.",termsT:"Conecta a tu manera",termsS:"Dímelo Tú es primero un intercambio de idiomas. Si también quieres conocer a alguien especial, tú decides.",t1:"Solo aprender o abierto a coquetear: tú eliges y puedes cambiarlo cuando quieras.",t2:"El chat privado solo se abre cuando los dos quieren. Fotos solo cuando tú las permites.",t3:"Bloquea y reporta desde cualquier chat, gratis para todos. Solo adultos de 18+.",cardL:"TU CONFIGURACIÓN",cardA:"Compañero de idiomas",cardB:"Modo coqueteo ♥",cardN:"En este ejemplo, el modo coqueteo está apagado. Actívalo solo si quieres.",joinT:"Únete a la lista de espera",joinS:"Invitaremos a grupos pequeños, equilibrando hablantes de inglés y español para que todos tengan compañero. Nuestros primeros 30 socios fundadores reciben 1 año de Premium gratis.",email:"Correo electrónico",speak:"Hablo",learn:"Quiero aprender",oEn:"Inglés",oEs:"Español",oOther:"Otro idioma",other:"¿Qué idioma?",city:"Ciudad (opcional)",adult:"Tengo 18 años o más y quiero recibir correos de Dímelo Tú. Puedes darte de baja cuando quieras.",submit:"Únete a la lista",doneT:"¡Ya estás en la lista!",doneP:"Te escribiremos cuando sea tu turno. Síguenos en Instagram y Facebook: @dimelotu",foot:"¿Preguntas? hola@dimelotu.app"};
+const EN={};document.querySelectorAll('[data-t]').forEach(e=>{EN[e.dataset.t]=e.textContent});
+const ERR={en:{email:"Enter a valid email.",adult:"Please confirm you're 18 or older.",same:"Pick two different languages.",other:"Tell us which language.",net:"Couldn't send that right now. Try again in a minute.",dup:"You're already on the list. We'll be in touch!"},es:{email:"Escribe un correo válido.",adult:"Confirma que tienes 18 años o más.",same:"Elige dos idiomas diferentes.",other:"Dinos qué idioma.",net:"No se pudo enviar ahora. Inténtalo en un minuto.",dup:"Ya estás en la lista. ¡Te escribiremos!"}};
+let L='en';
+const setLang=l=>{L=l;document.documentElement.lang=l;const d=l==='es'?ES:EN;document.querySelectorAll('[data-t]').forEach(e=>{if(d[e.dataset.t])e.textContent=d[e.dataset.t]});document.querySelectorAll('[data-alt]').forEach(e=>{e.textContent=(l==='es'?EN:ES)[e.dataset.alt]||''});document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));try{localStorage.setItem('dt_lang',l)}catch(e){}};
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.set)));
+let start='en';try{start=localStorage.getItem('dt_lang')||((navigator.language||'').startsWith('es')?'es':'en')}catch(e){}
+setLang(start);
+const $=id=>document.getElementById(id);
+const sp=$('speaks'),le=$('learning'),err=$('err');
+const syncOther=()=>{$('otherWrap').hidden=!(sp.value==='other'||le.value==='other')};
+sp.addEventListener('change',()=>{if(sp.value===le.value&&sp.value!=='other')le.value=sp.value==='en'?'es':'en';syncOther();err.textContent=''});
+le.addEventListener('change',()=>{if(sp.value===le.value&&le.value!=='other')sp.value=le.value==='en'?'es':'en';syncOther();err.textContent=''});
+['email','other','adult'].forEach(id=>$(id).addEventListener('input',()=>{err.textContent=''}));
+const URL_='https://ijqnclqwmygwdrspqlti.supabase.co/rest/v1/waitlist',KEY='sb_publishable_mVfgd0_os2VO29vt7TR7mg_VaEt3HiS';
+$('f').addEventListener('submit',async ev=>{
+  ev.preventDefault();const m=ERR[L];
+  const email=$('email').value.trim();
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){err.textContent=m.email;$('email').focus();return}
+  if(sp.value===le.value&&sp.value!=='other'){err.textContent=m.same;return}
+  const other=$('other').value.trim();
+  if(!$('otherWrap').hidden&&other.length<2){err.textContent=m.other;$('other').focus();return}
+  if(!$('adult').checked){err.textContent=m.adult;return}
+  const go=$('go');go.disabled=true;
+  try{
+    const r=await fetch(URL_,{method:'POST',headers:{apikey:KEY,Authorization:'Bearer '+KEY,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify({email,speaks:sp.value,learning:le.value,other_language:other||null,city:$('city').value.trim()||null,site_lang:L})});
+    if(r.status===409){err.textContent=m.dup;go.disabled=false;return}
+    if(!r.ok)throw new Error(r.status);
+    $('fields').hidden=true;$('done').hidden=false;
+  }catch(e){err.textContent=m.net;go.disabled=false}
+});
+}
+</script>
+</body>
+</html>
