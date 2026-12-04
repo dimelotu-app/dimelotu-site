@@ -73,6 +73,16 @@ tr:last-child td{border-bottom:0}
     <input id="pw" type="password" autocomplete="current-password" required>
     <div id="loginErr" class="err" role="alert"></div>
     <button class="primary" type="submit">Sign in</button>
+    <button class="ghost small" type="button" id="forgot">Forgot password?</button>
+  </form>
+
+  <form id="reset" class="card" hidden style="max-width:380px;margin:60px auto;display:flex;flex-direction:column;gap:12px">
+    <h2 style="margin:0;font-size:22px">Choose a new password</h2>
+    <p class="muted">This also becomes your password in the Dímelo Tú app.</p>
+    <label class="muted" for="newPw">New password (at least 8 characters)</label>
+    <input id="newPw" type="password" autocomplete="new-password" minlength="8" required>
+    <div id="resetErr" class="err" role="alert"></div>
+    <button class="primary" type="submit">Save new password</button>
   </form>
 
   <main id="app" hidden>
@@ -153,6 +163,7 @@ function show(signedIn) {
 }
 
 async function start() {
+  if (location.hash.includes('type=recovery')) return; // the reset form takes over
   const { data: { session } } = await sb.auth.getSession();
   if (!session) return show(false);
   let ok = false;
@@ -254,6 +265,27 @@ $('login').addEventListener('submit', async (e) => {
   const { error } = await sb.auth.signInWithPassword({ email: $('email').value.trim(), password: $('pw').value });
   if (error) { $('loginErr').textContent = 'Wrong email or password.'; return; }
   $('pw').value = '';
+  start();
+});
+$('forgot').onclick = async () => {
+  const email = $('email').value.trim();
+  if (!email) { $('loginErr').textContent = 'Type your email above first, then tap Forgot password.'; return; }
+  const { error } = await sb.auth.resetPasswordForEmail(email, { redirectTo: 'https://dimelotu.app/admin.html' });
+  $('loginErr').textContent = error ? 'Could not send the email. Try again in a minute.' : '';
+  if (!error) toast('Check your email for the reset link');
+};
+// Arriving from the reset email: let the person choose a new password.
+sb.auth.onAuthStateChange((event) => {
+  if (event === 'PASSWORD_RECOVERY') { $('login').hidden = true; $('app').hidden = true; $('reset').hidden = false; }
+});
+$('reset').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const { error } = await sb.auth.updateUser({ password: $('newPw').value });
+  if (error) { $('resetErr').textContent = error.message || 'Could not save.'; return; }
+  $('newPw').value = '';
+  $('reset').hidden = true;
+  toast('Password saved');
+  history.replaceState(null, '', location.pathname);
   start();
 });
 $('logout').onclick = async () => { await sb.auth.signOut(); show(false); };
